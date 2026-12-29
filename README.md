@@ -2,14 +2,18 @@
 
 Technology: C++ Programming
 
-Project Overview 
+Project Overview
+
 This project is a C++ library of generic data structures that provides object-oriented 
 implementations of both linear and non-linear data structures. 
+
 It offers ready-to-use functionalities for fundamental as well as advanced operations, 
 designed in a generic way using templates so that they can be reused with any data type. 
 The library is designed to support clean OOP principles, modularity, and extensibility—
 making it suitable for both academic learning and real-world application development. 
+
 Key Features 
+
 • Linear Data Structures
 ◦ Singly Linear Linked List 
 ◦ Singly Circular Linked List 
@@ -27,7 +31,7 @@ Key Features
 ◦ Same implementation works for integers, floats, strings, and custom objects. 
 • Library Format
 ◦ Designed as a reusable C++ library that can be linked with client applications. 
-Piyush Khairnar-7588945488 आम्ही Technical संस्कार करतो !!! ©Marvellous Infosystem Visit : www.marvellousinfosystems.com Page 1 Marvellous Infosystems : Pre-Placement Activity 
+
 Learning Outcomes 
 • Mastery of C++ Object-Oriented Programming (OOP) principles. 
 • Strong foundation in linear and non-linear data structures. 
